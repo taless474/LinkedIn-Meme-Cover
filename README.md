@@ -13,7 +13,7 @@ I started with a meme from *Agent X Comics*, a familiar scene of a developer sur
 As someone who codes in C++, I resonated with it immediately.
 
 <p align="center">
-  <img src="images/meme.png" width="800">
+  <img src="images/meme.png" width="500">
 </p>
 
 The goal was to turn this into a LinkedIn cover image:
@@ -34,7 +34,7 @@ Target size: **1584 × 396 px** (LinkedIn cover requirement)
 I had previously tried doing constrained image edits in GUI-based image generation tools (Tintina comic book) and repeatedly hit issues that made careful iteration difficult.
 
 <p align="center">
-  <img src="images/tintina.png" width="800">
+  <img src="images/tintina.png" width="500">
 </p>
 
 The concrete problems were:
@@ -56,7 +56,11 @@ Because of this, I wanted a workflow with:
 
 ## The plan split the problem into two stages
 
-Trying to do everything in one generation was unreliable, so I split the task into two explicit stages.
+Trying to do everything in one generation was unreliable (see below picture), so I split the task into two explicit stages.
+
+<p align="center">
+  <img src="images/nocode.png" width="800">
+</p>
 
 ### Stage 1 replace the character only
 
@@ -80,13 +84,13 @@ Results included:
 - style simplification  
 
 <p align="center">
-  <img src="images/fail_stage1_01.png" width="600">
-  <img src="images/fail_stage1_02.png" width="600">
+  <img src="images/fail_stage1_01.png" width="500">
+  <img src="images/fail_stage1_02.png" width="500">
 </p>
 
 <p align="center">
-  <img src="images/fail_stage1_03.png" width="600">
-  <img src="images/fail_stage1_04.png" width="600">
+  <img src="images/fail_stage1_03.png" width="500">
+  <img src="images/fail_stage1_04.png" width="500">
 </p>
 
 At this point, I tried the same task once using the UI and even though the result was not perfect, the difference was immediately obvious.
@@ -237,14 +241,7 @@ The failures encountered here align with known reports:
 
 These issues are inherent to how diffusion-based models condition on context.
 
-## What I would do differently next time
-
-- Enforce all geometry and layout constraints entirely in code  
-- Use models only for texture and color refinement  
-- Avoid semantic masks whenever possible in favor of explicit pixel guarantees  
-- Treat UI and API as different products with different affordances rather than interchangeable interfaces  
-
-## Models used
+### Models used
 
 This project used the following OpenAI models at different stages:
 
@@ -256,13 +253,22 @@ This project used the following OpenAI models at different stages:
 
 Both UI and API paths are documented because they exhibit meaningfully different behavior under tight constraints.
 
-### How to use this code
+## What I would do differently next time
+
+- Enforce all geometry and layout constraints entirely in code  
+- Use models only for texture and color refinement  
+- Avoid semantic masks whenever possible in favor of explicit pixel guarantees  
+- Treat UI and API as different products with different affordances rather than interchangeable interfaces  
+
+
+
+## How to use this code
 
 #### Prepare your inputs
 
 Put your files in the `assets` folder:
 
-```
+```bash
 assets/
 ├── meme.png      # the original meme
 ├── me.jpeg       # your reference photo

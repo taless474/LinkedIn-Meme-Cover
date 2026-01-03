@@ -2,120 +2,77 @@
 > They reflect iterative experimentation and strict constraints.
 > They are shared for transparency, not as a recommended solution.
 
-# STAGE 1 — STRICT IMAGE EDIT (POSE-LOCKED, SHAPE-FREE)
+# STAGE 1 — STRICT IMAGE EDIT (POSE-LOCKED, IDENTITY SWAP)
 
 STRICT IMAGE EDIT — DO NOT REDRAW THE MEME.
 
-You are editing an existing meme image.
-Everything in the meme must remain pixel-faithful and unchanged except for the person.
-If there is any uncertainty, change less, not more.
+You are editing an existing meme image (“base meme”).
+Goal: replace ONLY the existing character with the subject from the reference photo.
+Everything else must remain unchanged.
 
----
+If uncertain, change less, not more.
 
-## Absolute constraints (must follow exactly):
+## Hard rules
 
-- Preserve the original meme framing, composition, and perspective exactly.
-- Preserve all line thickness, shading style, and color palette.
-- Preserve all objects exactly as they are: desk, monitors, cables, background, props.
-- Do NOT add, remove, duplicate, simplify, or reinterpret anything.
-- No extra mice.
-- No extra monitors.
-- No new props.
-- Do NOT crop, zoom, stretch, or shift the scene.
-- All visible cables must remain continuous and believable.
+### 1) Do not change the meme scene
+- Keep the exact framing, composition, perspective, and scale.
+- Do NOT crop, zoom, stretch, rotate, shift, or recompose anything.
+- Keep all objects exactly the same (desk, monitors, cables, background, props).
+- Do NOT add or remove objects (no extra mice, monitors, props).
+- Keep cables continuous and believable.
 
----
-
-## Speech bubble (FROZEN):
-
-The speech bubble must remain pixel-identical:
+### 2) Speech bubble is frozen
+The speech bubble must remain identical:
 - same text
 - same font
 - same wording
 - same placement
 - same shape
 
-Do NOT redraw, retype, paraphrase, or restyle the bubble.
+Do NOT redraw, retype, paraphrase, or restyle it.
 
----
+### 3) Only allowed modification
+- Replace the original character with the subject from the reference photo.
+- No other pixels should change outside the character region.
 
-## The only allowed change:
+## Pose (locked) vs identity (from reference)
 
-Replace the man in the meme with the woman from the reference photo.
-No other changes are permitted.
-
----
-
-## POSE VS BODY SHAPE (CRITICAL):
-
-### Pose — MUST be preserved exactly
-Preserve the original character’s pose, including:
-- arm positions and raised fists
+### Pose — MUST match the original character exactly
+Preserve the base character’s:
+- arm positions (including raised fists)
 - head tilt and angle
 - torso lean
 - seated posture
 - orientation relative to the monitors
 
-### Body shape — MUST NOT be copied
-Do NOT preserve the original character’s body shape or volume.
-The woman’s body proportions must follow the reference photo:
-- realistic
-- proportional
-- not exaggerated
+### Reference is a profile picture (face-only) — IMPORTANT
+Because the reference does not show the full body:
+- Do NOT invent new body proportions, clothing, or torso shape.
+- Keep the base meme character’s body silhouette and outfit consistent with the original.
+- Only adjust what is necessary to integrate the new subject naturally into the locked pose.
 
----
+## Head & face (identity swap rules)
 
-## Body & torso rules (STRICT):
+- Keep the head size, placement, and silhouette consistent with the base meme character.
+- Adapt the subject’s facial features to the existing cartoon head size (do not enlarge the head).
+- Keep the original gaze direction and expression as closely as possible.
+- Do NOT thicken outlines or simplify facial geometry compared to the base meme style.
 
-- Do NOT widen, thicken, or inflate the torso.
-- Do NOT exaggerate chest, waist, belly, or shoulders.
-- Body volume must remain natural and realistic.
-- If uncertain, err on the side of slimmer, not wider.
+## Hair rules
 
----
+- Match the subject’s hair color and general style.
+- Keep hair off the face: no strands crossing eyes/forehead/cheeks.
+- Do not let hair alter the background/props or spill into unrelated areas.
 
-## Face & head rules:
+## Style matching
 
-- The head size must remain the same as the original cartoon head.
-- Facial proportions must adapt to that existing head size without expanding it.
-- Do NOT round, widen, or soften the face.
-- Do NOT thicken outlines or simplify facial geometry.
-- Eye direction, gaze angle, and expression must remain identical to the original character.
+- Match the base meme’s line thickness, shading, and color palette.
+- Do NOT change global lighting, contrast, or saturation.
+- Do NOT beautify or restyle; remain consistent with the meme’s cartoon look.
 
----
-
-## Hair rules:
-
-- Brunette, shoulder-length, wavy hair.
-- Hair must be kept off the face, matching the original character’s clean face framing.
-- No strands may cross the forehead, cheeks, or eyes.
-- Hair volume must fit entirely within the original head silhouette.
-
----
-
-## Style rules:
-
-- Maintain the original meme’s cartoon style exactly.
-- Do NOT beautify, exaggerate, or stylize differently.
-- Do NOT change lighting, contrast, or saturation.
-
----
-
-## Conflict resolution rule:
-
-If there is a conflict between:
-- preserving the meme’s pose and layout
-- and matching the woman’s proportions
-
-Preserve the pose and layout, but keep the woman’s proportions realistic.
-
----
-
-## Summary:
-
-Everything stays the same.
-Only the person changes.
-Pose is preserved.
-Body shape follows the woman.
-If unsure, change less, not more.
-
+## Conflict rule (priority order)
+If any requirement conflicts, prioritize in this order:
+1) speech bubble unchanged  
+2) scene unchanged (no zoom/redraw/extra props)  
+3) pose locked  
+4) identity swap from the reference face within the locked pose  
